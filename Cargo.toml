@@ -1,0 +1,17 @@
+[package]
+name = "sigmaos-deb-systemd-invoke"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d"
+
+[lib]
+name = "sigmaos_deb_systemd_invoke"
+path = "src/lib.rs"
+
+[[bin]]
+name = "deb-systemd-invoke"
+path = "src/main.rs"
+
+[dev-dependencies]
+tempfile = "3"

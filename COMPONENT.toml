@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-deb-systemd-invoke"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d"
+upstream = []
+
+[contract]
+provides = ["deb-systemd-invoke", "sigmaos-deb-systemd-invoke"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test; 94/94 differential scenarios vs real deb-systemd-invoke"
+next_milestone = "deb-systemd-helper companion integration"
