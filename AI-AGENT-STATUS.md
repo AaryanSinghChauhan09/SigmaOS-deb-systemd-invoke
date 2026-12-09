@@ -12,7 +12,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 0
 - **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -29,6 +29,13 @@ Inspired by: deb-systemd-invoke (dpkg)
 - Study the named open-source counterpart(s) for interface,
   edge-case, and packaging conventions; adopt what fits SigmaOS
   identity and record deliberate divergences in the wiki.
+- Debian counterpart: follow Debian packaging and policy
+  conventions where applicable — maintainer-script ordering
+  (preinst/postinst/prerm/postrm), conffile handling,
+  menu/doc registration, and clean upgrade/downgrade paths.
+- deb-systemd family: honor `policy-rc.d` exit-101
+  semantics, `/var/lib/dpkg/info/*.list` state files, and
+  maintainer-script `deb-systemd-invoke` argv conventions.
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
