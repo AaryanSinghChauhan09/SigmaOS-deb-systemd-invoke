@@ -7,25 +7,28 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-deb-systemd-invoke
-- **Description:** (no description)
-- **Implementation:** 1 source file(s), ~587 LOC
-- **Language:** shell · **Maturity:** unknown
+- **Description:** deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d
+- **Implementation:** Rust crate — 2 source file(s), ~530 LOC
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 0
-- **Last commit:** Log SigmaOS-deb-systemd-helper (2026-12-09)
-- **Working tree:** 1867 uncommitted change(s)
+- **Last commit:** deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d (2026-12-09)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
-- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-changelog.git
+- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke.git
 - **Unpushed commits:** 0
-- **Registry:** NOT in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
-- **Provides:** —
+- **Registry:** declared in COMPONENTS.toml
+- **Interconnect:** `tools-sigmaos.sh` present
+- **Provides:** deb-systemd-invoke, sigmaos-deb-systemd-invoke
 - **Depends on:** —
 
 ## AI agent rules for future development
 
-Inspired by: SigmaOS fleet conventions (distro-grade engineering discipline)
+Inspired by: deb-systemd-invoke (dpkg)
+- Study the named open-source counterpart(s) for interface,
+  edge-case, and packaging conventions; adopt what fits SigmaOS
+  identity and record deliberate divergences in the wiki.
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
