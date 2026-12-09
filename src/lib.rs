@@ -7,6 +7,8 @@
 //! perl `system()`/backtick/`die`/`exec` semantics including `$!`/`$?`
 //! exit-status quirks.
 
+#![forbid(unsafe_code)]
+
 use std::io;
 use std::os::unix::process::CommandExt;
 use std::process::{Command, ExitStatus, Stdio};
