@@ -28,6 +28,8 @@ dpkg-deb -x "$DEB" "$WORK/root"
     || { echo "FAIL: sigmaos-deb-systemd-invoke binary missing/not executable" >&2; exit 1; }
 [ -f "$WORK/root/usr/share/doc/sigmaos-deb-systemd-invoke/copyright" ] \
     || { echo "FAIL: copyright missing" >&2; exit 1; }
+[ -f "$WORK/root/usr/share/doc/sigmaos-deb-systemd-invoke/changelog.Debian.gz" ] \
+    || { echo "FAIL: changelog.Debian.gz missing" >&2; exit 1; }
 
 # deb-systemd-invoke has no --help; bare invocation prints usage (rc 1).
 out="$("$WORK/root/usr/bin/sigmaos-deb-systemd-invoke" 2>&1 || true)"
