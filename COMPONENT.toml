@@ -12,5 +12,5 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "cargo test; 94/94 differential scenarios vs real deb-systemd-invoke"
+test_evidence = "cargo test; 94/94 differential scenarios vs real deb-systemd-invoke; tests/build-deb.sh PASS"
 next_milestone = "deb-systemd-helper companion integration"
