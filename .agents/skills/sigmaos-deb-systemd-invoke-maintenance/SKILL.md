@@ -1,6 +1,6 @@
 ---
 name: sigmaos-deb-systemd-invoke-maintenance
-description: Maintain SigmaOS-deb-systemd-invoke (system): deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d
+description: "Maintain SigmaOS-deb-systemd-invoke (system): deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d"
 ---
 
 # SigmaOS-deb-systemd-invoke Maintenance & Parity Skill
