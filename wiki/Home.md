@@ -4,7 +4,7 @@ deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d
 
 ## Overview
 
-`SigmaOS-deb-systemd-invoke` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-deb-systemd-invoke` — deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
