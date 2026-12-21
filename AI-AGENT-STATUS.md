@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-deb-systemd-invoke
 - **Description:** deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d
-- **Implementation:** Rust crate — 2 source file(s), ~532 LOC
+- **Implementation:** Rust — 3 source file(s), ~866 LOC + 3 shell script(s), ~141 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs(wiki): Debian-track readiness pointer for agents (2026-12-20)
