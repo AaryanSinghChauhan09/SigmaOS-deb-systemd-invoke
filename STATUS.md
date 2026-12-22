@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  deb-systemd-invoke  sigmaos-deb-systemd-invoke
+- Provides:  `deb-systemd-invoke`, `sigmaos-deb-systemd-invoke`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
