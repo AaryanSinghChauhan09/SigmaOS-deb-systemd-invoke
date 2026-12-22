@@ -6,7 +6,7 @@ deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d
 
 SigmaOS-deb-systemd-invoke is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `deb-systemd-invoke` `sigmaos-deb-systemd-invoke`
+**Provides:** `deb-systemd-invoke`, `sigmaos-deb-systemd-invoke`
 
 **Depends on:** (none)
 
