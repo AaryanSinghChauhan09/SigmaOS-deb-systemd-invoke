@@ -3,6 +3,7 @@ name = "sigmaos-deb-systemd-invoke"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke"
 description = "deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d"
 
 [lib]
