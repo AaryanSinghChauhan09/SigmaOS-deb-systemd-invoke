@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
