@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-deb-systemd-invoke
 - **Description:** deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d
-- **Implementation:** Rust — 3 source file(s), ~866 LOC + 3 shell script(s), ~141 LOC
+- **Implementation:** Rust — 3 source file(s), ~866 LOC + 3 shell script(s), ~184 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore(cargo): add repository URL to package metadata (2026-12-23)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
 - **Working tree:** clean
 
 ## Connection status
