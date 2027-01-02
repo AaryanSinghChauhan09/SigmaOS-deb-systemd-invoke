@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! deb-systemd-invoke CLI — drop-in compatible with the reference tool.
 
 use sigmaos_deb_systemd_invoke as dsi;
